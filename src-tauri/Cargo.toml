@@ -1,0 +1,20 @@
+[package]
+name = "snooper"
+version = "1.1.0"
+description = "A fast, resource-conscious Windows file discovery application"
+authors = ["Snooper contributors"]
+edition = "2021"
+
+[lib]
+name = "snooper_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+ignore = "0.4"
+base64 = "0.22"
+sysinfo = "0.33"
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
